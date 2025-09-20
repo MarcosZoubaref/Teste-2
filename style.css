@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da Página */
+body {
+    background-color: azure;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: black;
+}
+
+header {
+    background-color: rgb(41, 58, 58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: rgb(170, 170, 21);
+}
+
+section > h2 {
+    display: block;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: left;
+    font-size: 1.8rem;
+    color: #444;
+    margin-bottom: 16px;
+}
+
+nav {
+    display: flex;
+    height: 60px;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    font-weight: bold;
+    background-color: lightslategray;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+    background-color: black;
+}
+
+#banner {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.banner-conteiner {
+    width: 90%;
+    max-width: 1000px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.banner-conteiner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.two-column {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin: 40px auto;
+    padding: 0 20px;
+    max-width: 1100px;
+    gap: 30px;
+}
+
+.texto {
+    flex: 1;
+    min-width: 280px;
+}
+
+.texto h2,
+.texto h3 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.texto ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.video-container {
+    flex: 1;
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    min-width: 280px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+    color: white;
+    font-size: 0.9rem;  /* Correção do tamanho de fonte */
+    text-align: center;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    /* Ajustes para o banner */
+    .banner-conteiner {
+        height: 250px;
+    }
+
+    /* Ajustes para as colunas em telas menores */
+    .two-column {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px; /* Ajuste do gap */
+    }
+
+    .texto,
+    .video-container {
+        min-width: 100%; /* Garantir que cada coluna tenha 100% da largura */
+    }
+
+    /* Ajustes para a navegação */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+        gap: 10px;
+    }
+
+    nav a {
+        padding: 10px 20px;
+    }
+
+    /* Ajuste da fonte nos títulos em telas menores */
+    header h1 {
+        font-size: 2rem;
+    }
+
+    section > h2 {
+        font-size: 1.6rem; /* Reduzindo o tamanho da fonte em telas menores */
+    }
+
+    footer {
+        font-size: 0.8rem;  /* Ajuste para uma fonte menor no rodapé */
+    }
+}
+
+@media (max-width: 480px) {
+    /* Fontes ainda menores para dispositivos muito pequenos */
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    section > h2 {
+        font-size: 1.4rem;
+    }
+
+    footer {
+        font-size: 0.7rem;
+    }
+}
